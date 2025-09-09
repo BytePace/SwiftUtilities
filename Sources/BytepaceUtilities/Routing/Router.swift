@@ -9,10 +9,12 @@
 import Foundation
 import UIKit
 
+@MainActor
 public protocol Closable: AnyObject {
     func close()
 }
 
+@MainActor
 public protocol RouterProtocol: AnyObject {
     associatedtype ViewController: UIViewController
     var viewController: ViewController? { get }
@@ -22,6 +24,7 @@ public protocol RouterProtocol: AnyObject {
     func close()
 }
 
+@MainActor
 open class Router<RouterViewController>: RouterProtocol, Closable where RouterViewController: UIViewController {
     public typealias ViewController = RouterViewController
     

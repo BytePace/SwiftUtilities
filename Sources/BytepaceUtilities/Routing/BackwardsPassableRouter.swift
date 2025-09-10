@@ -9,6 +9,7 @@
 import Foundation
 import UIKit
 
+@MainActor
 public protocol BackwardsPassableRouter {
     associatedtype PassType
     

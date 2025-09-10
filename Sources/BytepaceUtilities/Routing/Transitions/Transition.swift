@@ -9,6 +9,7 @@
 import Foundation
 import UIKit
 
+@MainActor
 public protocol Transition: AnyObject {
     var viewController: UIViewController? { get set }
 
